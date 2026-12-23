@@ -1,0 +1,11 @@
+{
+    "name": "sulu-x-commerce-bundle",
+    "description": "Sulu admin screens of the X-Commerce bundle. The name must match sulu-*-bundle so Sulu's webpack config transpiles it.",
+    "version": "0.1.0",
+    "private": true,
+    "main": "index.js",
+    "peerDependencies": {
+        "react": "^17.0.0",
+        "sulu-admin-bundle": "*"
+    }
+}

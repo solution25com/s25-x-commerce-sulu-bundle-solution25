@@ -1,0 +1,60 @@
+{
+    "name": "solution25/x-commerce-sulu-bundle",
+    "description": "X-Commerce AI Shopping Assistant for Sulu 3: website chat widget, search integration, assistant tools and tool endpoints.",
+    "type": "sulu-bundle",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "solution25 GmbH",
+            "homepage": "https://www.solution25.com",
+            "role": "Manufacturer"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "sulu/sulu": "^3.0",
+        "symfony/config": "^7.4 || ^8.0",
+        "symfony/dependency-injection": "^7.4 || ^8.0",
+        "symfony/http-kernel": "^7.4 || ^8.0",
+        "symfony/routing": "^7.4 || ^8.0",
+        "twig/twig": "^3.0",
+        "symfony/http-client": "^7.4 || ^8.0",
+        "ext-sodium": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5",
+        "squizlabs/php_codesniffer": "^3.13"
+    },
+    "suggest": {
+        "cmsig/seal": "The assistant tools search and read the Sulu website search index (installed with Sulu 3)."
+    },
+    "autoload": {
+        "psr-4": {
+            "Solu1\\XCommerceSulu\\": "src/",
+            "Solu1\\XCommerceSulu\\Migrations\\": "migrations/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Solu1\\XCommerceSulu\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "0.1.x-dev"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "lint": "find src tests config migrations -name '*.php' -print0 | xargs -0 -n1 php -l",
+        "cs": "phpcs",
+        "cs-fix": "phpcbf"
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": false,
+            "symfony/flex": false,
+            "symfony/runtime": false
+        }
+    }
+}
